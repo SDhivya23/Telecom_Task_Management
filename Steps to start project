@@ -1,0 +1,10 @@
+For React:
+
+go to c drive react and cmd
+npm install -g create-react-app(one time install)
+set path=%path%;C:\Users\dhivyasu\AppData\Roaming\npm;
+create-react-app project_name
+npm install -g reactjs-component-generator
+rg component com_name -f
+npm i react-router-dom
+npm install axios
